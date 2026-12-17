@@ -27,7 +27,7 @@ module "ollama" {
 }
 
 module "openwebui" {
-  source = "github.com/conn3xorg/circuit-openwebui?ref=v0.1.1"
+  source = "github.com/conn3xorg/circuit-openwebui?ref=v0.1.2"
 
   depends_on = [module.ollama]
 
