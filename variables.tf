@@ -35,18 +35,18 @@ variable "ssh_become" {
 
 variable "openwebui_version" {
   type        = string
-  default     = "v0.12.5"
-  description = "Tag of the ghcr.io/open-webui/open-webui image, such as \"v0.12.5\". Change image_digest with it."
+  default     = "v0.14.1"
+  description = "Tag of the ghcr.io/open-webui/open-webui image, such as \"v0.14.1\". Change image_digest with it."
 
   validation {
     condition     = can(regex("^[A-Za-z0-9_][A-Za-z0-9_.-]*$", var.openwebui_version))
-    error_message = "openwebui_version must be an image tag, such as \"v0.12.5\"."
+    error_message = "openwebui_version must be an image tag, such as \"v0.14.1\"."
   }
 }
 
 variable "image_digest" {
   type        = string
-  default     = "sha256:03443b8de6b617da9d900edd09b4bf1cb0ddbfdcba6afb42c548336a0b821ded"
+  default     = "sha256:a26ae0907221c1ad18662a25c4430116c65d53063d43586f9bffbb3e8e528523"
   description = "Digest of the image for openwebui_version, such as \"sha256:0344...\". Podman pulls by the digest, so a tag that moves upstream can't change what runs."
 
   validation {

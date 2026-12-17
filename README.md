@@ -165,8 +165,8 @@ The admin password stays in the env file, where Open WebUI ignores it once it ha
 | `database_url` | string | `null` | PostgreSQL URL, such as `"postgresql://openwebui:PASSWORD@127.0.0.1:5432/openwebui"`. When null, SQLite in the volume. Ephemeral and sensitive. |
 | `persistent_config` | bool | `false` | Let settings changed in the admin panel outlive a restart. |
 | `offline_mode` | bool | `true` | Open WebUI's `OFFLINE_MODE`: no Hugging Face downloads, no version check and no `pip` installs for tools. |
-| `openwebui_version` | string | `"v0.12.5"` | Tag of `ghcr.io/open-webui/open-webui`. Change `image_digest` with it. |
-| `image_digest` | string | `"sha256:03443b8d..."` | Digest of the image for `openwebui_version`. Podman pulls by the digest. Find it on the [package page](https://github.com/open-webui/open-webui/pkgs/container/open-webui) or with `skopeo inspect docker://ghcr.io/open-webui/open-webui:TAG`. |
+| `openwebui_version` | string | `"v0.14.1"` | Tag of `ghcr.io/open-webui/open-webui`. Change `image_digest` with it. |
+| `image_digest` | string | `"sha256:a26ae090..."` | Digest of the image for `openwebui_version`. Podman pulls by the digest. Find it on the [package page](https://github.com/open-webui/open-webui/pkgs/container/open-webui) or with `skopeo inspect docker://ghcr.io/open-webui/open-webui:TAG`. |
 | `listen_address` | string | `"127.0.0.1"` | Address Open WebUI listens on. `"0.0.0.0"` listens on every address. |
 | `port` | number | `8080` | Port Open WebUI listens on. |
 | `environment` | map(string) | `{}` | More of Open WebUI's [environment variables](https://docs.openwebui.com/reference/env-configuration), such as `WEBUI_URL` or `ENABLE_ADMIN_CHAT_ACCESS`. Ephemeral and sensitive: they go into the same env file and never the plan or state. The variables that have inputs of their own, and the telemetry and sharing switches the circuit keeps off, aren't allowed here. |
