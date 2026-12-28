@@ -182,7 +182,7 @@ The admin password stays in the env file, where Open WebUI ignores it once it ha
 
 ## Requirements
 
-Requires Conn3x v0.6.9 or later and systemd on each host. The image is built for amd64 and arm64. Each host needs to reach its package mirror and `ghcr.io`, and about 10 GB of free disk for the image. `conn3x init` fetches circuit-podman from GitHub.
+Requires Conn3x v0.28.0 or later and systemd on each host. The image is built for amd64 and arm64. Each host needs to reach its package mirror and `ghcr.io`, and about 10 GB of free disk for the image. `conn3x init` fetches circuit-podman from GitHub.
 
 Open WebUI on its own used under 1 GB of memory in testing. A model in Ollama beside it needs its own memory on top.
 
